@@ -66,3 +66,19 @@ section:hover>.section-wrap>.section-heading .section-kicker{letter-spacing:3.7p
 .release-year{font-family:Cinzel,serif;font-size:clamp(70px,12vw,150px);font-weight:600;line-height:1;color:#ffffff09;letter-spacing:-8px;flex-shrink:0}
 .release-footer{border-top:1px solid #ffffff18;padding-top:14px;display:flex;justify-content:space-between;gap:15px;color:#777;font-size:8px;letter-spacing:1.5px}
 @media(max-width:600px){.official-release{padding:23px 20px 18px}.release-body{padding:23px 0 18px}.release-year{display:none}.release-footer{font-size:7px;letter-spacing:.8px;flex-direction:column;gap:6px}}
+
+/* Páginas del comunicado oficial: imágenes reales, adaptables y ampliables */
+.release-pages{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:22px}
+.release-pages a{display:block;background:#08090d;border:1px solid #ffffff22;padding:8px;transition:border-color .25s,transform .25s}
+.release-pages a:hover{border-color:#c5a15c;transform:translateY(-3px)}
+.release-pages img{display:block;width:100%;height:auto;object-fit:contain}
+@media(max-width:600px){.release-pages{grid-template-columns:1fr;gap:14px}.release-pages a{padding:6px}}
+
+/* Perfiles del equipo */
+.team-people{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:16px}
+.team-person{display:flex;align-items:center;gap:20px;padding:24px;background:#191919;border:1px solid #ffffff18;transition:border-color .25s,transform .25s}
+.team-person:hover{border-color:#b99b5d;transform:translateY(-3px)}
+.team-initial{width:58px;height:58px;flex:0 0 58px;display:grid;place-items:center;border:1px solid #b99b5d;color:#d1b16b;font:28px Cinzel,serif}
+.team-person h3{font:22px Cinzel,serif;margin:0 0 5px;color:#eee}
+.team-person p{font-size:12px;color:#b99b5d;margin:0}
+@media(max-width:600px){.team-people{grid-template-columns:1fr}.team-person{padding:18px}}
